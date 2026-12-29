@@ -1,10 +1,10 @@
 ---
 ---
 {% assign venue = entry.abbr %}
-{% assign badge_class = 'pub-badge' %}
+{% assign badge_class = 'venue-tag' %}
 {% if entry.keywords contains 'preprint' %}
   {% assign venue = venue | default: 'arXiv' %}
-  {% assign badge_class = 'pub-badge pub-badge-preprint' %}
+  {% assign badge_class = 'venue-tag venue-tag-preprint' %}
 {% endif %}
 {% assign note = entry.note | strip %}
 {% assign show_bibtex = entry.bibtex_show | append: '' %}
@@ -44,31 +44,31 @@
       {%- endfor -%}
     </div>
     <div class="periodical">
-      {%- if entry.type == 'article' -%}
+      {%- if entry.keywords contains 'preprint' -%}
+        <em>arXiv preprint</em>, arXiv:{{ entry.arxiv }}
+      {%- elsif entry.type == 'article' -%}
         <em>{{ entry.journal }}</em>
-      {%- elsif entry.type == 'inproceedings' or entry.type == 'incollection' -%}
-        <em>{{ entry.booktitle }}</em>
       {%- else -%}
-        <em>{{ entry.type | default: 'arXiv preprint' }}</em>
-        {%- if entry.arxiv %}, arXiv:{{ entry.arxiv }}{% endif -%}
+        <em>{{ entry.booktitle }}</em>
       {%- endif -%}
-      {%- if entry.pages %}, pp. {{ entry.pages | replace: '--', '–' }}{% endif %}, {{ entry.year }}
+      {%- if entry.pages %}, pp. {{ entry.pages }}{% endif %}, {{ entry.year }}
     </div>
     {% if note.size > 0 %}
-      <div class="pub-note">{{ note }}</div>
+      <div class="pub-note">
+        <span class="pub-note-mark" aria-hidden="true">◇</span>
+        {{ note }}
+      </div>
     {% endif %}
     <div class="links">
-      {% if entry.arxiv %}
-        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0 pub-btn" role="button" target="_blank" rel="external nofollow noopener">
-          arXiv
-        </a>
+      {% if entry.keywords contains 'preprint' and entry.arxiv %}
+        <a class="pub-btn" href="https://arxiv.org/abs/{{ entry.arxiv }}" target="_blank" rel="external nofollow noopener">arXiv ↗</a>
       {% endif %}
       {% if show_bibtex == 'true' %}
-        <a class="bibtex btn btn-sm z-depth-0 pub-btn" role="button">Bib</a>
+        <a class="bibtex pub-btn" role="button" href="#bibtex-{{ entry.key }}" aria-controls="bibtex-{{ entry.key }}">BibTeX</a>
       {% endif %}
     </div>
     {% if show_bibtex == 'true' %}
-      <div class="bibtex hidden">
+      <div class="bibtex hidden" id="bibtex-{{ entry.key }}">
         {% highlight bibtex %}{{- entry.bibtex | hideCustomBibtex -}}{% endhighlight %}
       </div>
     {% endif %}

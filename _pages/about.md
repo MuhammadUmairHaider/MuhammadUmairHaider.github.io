@@ -6,176 +6,245 @@ selected_papers: false
 social: false
 ---
 
-I am a Ph.D. candidate in Computer Science at the University of Kentucky, advised by Dr. Muhammad AbuBakr Siddique. My research focuses on mechanistic interpretability of large language models, particularly causal circuit discovery, neuronal attribution, and representation geometry. I expect to complete my Ph.D. in May 2027.
+<div class="masthead">
+  <div class="masthead-main">
+    <p class="masthead-kicker">Research Monograph · Computer Science</p>
+    <h1 class="masthead-title">{{ site.title }}</h1>
+    <p class="masthead-subtitle">Ph.D. Candidate in Computer Science · University of Kentucky</p>
+    <div class="masthead-bio">
+      <p>
+        I am a Ph.D. candidate in Computer Science at the University of Kentucky, advised by Dr. Muhammad AbuBakr Siddique. My research focuses on
+        mechanistic interpretability of large language models, particularly causal circuit discovery, neuronal attribution, and representation
+        geometry. I expect to complete my Ph.D. in May 2027.
+      </p>
+      <p>
+        Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, where I worked on neural network compression,
+        pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS and my B.S. in Computer Science from the University of
+        Management and Technology, Pakistan.
+      </p>
+    </div>
+  </div>
 
-Previously, I was a Research Associate in the Computer Vision & Graphics Lab at LUMS, where I worked on neural network compression, pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS and my B.S. in Computer Science from the University of Management and Technology, Pakistan.
+  <aside class="masthead-dossier" aria-labelledby="dossier-heading">
+    <h2 class="dossier-label" id="dossier-heading">Dossier</h2>
+    <dl class="dossier-meta">
+      <dt>Location</dt>
+      <dd>Lexington, KY, USA</dd>
+      <dt>Expected Ph.D.</dt>
+      <dd>May 2027</dd>
+      <dt>Advisor</dt>
+      <dd>Dr. Muhammad AbuBakr Siddique</dd>
+    </dl>
+    <nav class="dossier-links" aria-label="Profile links">
+      <a href="mailto:{{ site.data.socials.email }}">Email</a>
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}&amp;hl=en" target="_blank" rel="noopener">
+        Google Scholar
+      </a>
+      <a href="https://github.com/{{ site.data.socials.github_username }}" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+    <a class="dossier-cv-btn" href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a>
 
-<div class="interest-row">
-  <div class="interest-label" id="research-interests">Research interests</div>
-  <ul class="interest-list" aria-labelledby="research-interests">
-    <li class="interest-chip">Mechanistic interpretability</li>
-    <li class="interest-chip">Causal circuit discovery</li>
-    <li class="interest-chip">Representation geometry</li>
-    <li class="interest-chip">Model compression</li>
-  </ul>
+    <div class="dossier-interests">
+      <h3 class="dossier-label" id="research-interests">Research Interests</h3>
+      <ol aria-labelledby="research-interests">
+        <li><span>01</span> Mechanistic interpretability</li>
+        <li><span>02</span> Causal circuit discovery</li>
+        <li><span>03</span> Representation geometry</li>
+        <li><span>04</span> Model compression</li>
+      </ol>
+    </div>
+  </aside>
 </div>
 
-<h2 id="publications">Publications</h2>
+<section class="editorial-section" id="publications" aria-labelledby="publications-heading">
+  <div class="section-rail">
+    <span class="section-index">01</span>
+    <h2 id="publications-heading">Publications</h2>
+    <p class="section-count">7 Reviewed · 3 Preprints</p>
+  </div>
+  <div class="section-body">
+    <h3>Peer-Reviewed Publications</h3>
 
-<h3>Peer-Reviewed Publications</h3>
+    <div class="publications">{% bibliography --group_by none --query @*[keywords=reviewed]* %}</div>
 
-<div class="publications">{% bibliography --group_by none --query @*[keywords=reviewed]* %}</div>
+    <h3>Preprints</h3>
 
-<h3>Preprints</h3>
+    <div class="publications">{% bibliography --group_by none --query @*[keywords=preprint]* %}</div>
+  </div>
+</section>
 
-<div class="publications">{% bibliography --group_by none --query @*[keywords=preprint]* %}</div>
+<section class="editorial-section" id="teaching" aria-labelledby="teaching-heading">
+  <div class="section-rail">
+    <span class="section-index">02</span>
+    <h2 id="teaching-heading">Teaching &amp; Service</h2>
+    <p class="section-count">5 Terms · 3 Service Years</p>
+  </div>
+  <div class="section-body">
+    <h3>Teaching</h3>
 
-<h2 id="teaching">Teaching &amp; Service</h2>
+    <p class="teaching-note">All appointments below were Teaching Assistant roles.</p>
 
-<h3>Teaching</h3>
+    <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">Spring 2025 &amp; Fall 2024</div>
+        <div class="record-main">
+          <div class="record-title">CS101: Intro to Computer Science</div>
+          <div class="record-sub">University of Kentucky</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">Spring 2024</div>
+        <div class="record-main">
+          <div class="record-title">CS215: Design &amp; Analysis of Algorithms</div>
+          <div class="record-sub">University of Kentucky</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">Spring 2020</div>
+        <div class="record-main">
+          <div class="record-title">CS437/5317: Deep Learning</div>
+          <div class="record-sub">LUMS</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">Fall 2015</div>
+        <div class="record-main">
+          <div class="record-title">MA210: Linear Algebra</div>
+          <div class="record-sub">UMT</div>
+        </div>
+      </li>
+    </ul>
 
-<p class="teaching-note">All appointments below were Teaching Assistant roles.</p>
+    <h3>Professional Service</h3>
 
-<ul class="record-list">
-  <li class="record-item">
-    <div class="record-date">Spring 2025 &amp; Fall 2024</div>
-    <div class="record-main">
-      <div class="record-title">CS101: Intro to Computer Science</div>
-      <div class="record-sub">University of Kentucky</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">Spring 2024</div>
-    <div class="record-main">
-      <div class="record-title">CS215: Design &amp; Analysis of Algorithms</div>
-      <div class="record-sub">University of Kentucky</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">Spring 2020</div>
-    <div class="record-main">
-      <div class="record-title">CS437/5317: Deep Learning</div>
-      <div class="record-sub">LUMS</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">Fall 2015</div>
-    <div class="record-main">
-      <div class="record-title">MA210: Linear Algebra</div>
-      <div class="record-sub">UMT</div>
-    </div>
-  </li>
-</ul>
+    <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">2026</div>
+        <div class="record-main">
+          <div class="record-title">Reviewer</div>
+          <div class="record-sub">ICML, COLM, ACL ARR, ICIP</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2025</div>
+        <div class="record-main">
+          <div class="record-title">Reviewer</div>
+          <div class="record-sub">NeurIPS, ICLR, ICIP</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2024</div>
+        <div class="record-main">
+          <div class="record-title">Reviewer</div>
+          <div class="record-sub">CIKM</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
 
-<h3>Professional Service</h3>
+<section class="editorial-section" id="background" aria-labelledby="background-heading">
+  <div class="section-rail">
+    <span class="section-index">03</span>
+    <h2 id="background-heading">Background</h2>
+    <p class="section-count">Education · Experience</p>
+  </div>
+  <div class="section-body">
+    <h3>Education</h3>
 
-<ul class="record-list">
-  <li class="record-item">
-    <div class="record-date">2026</div>
-    <div class="record-main">
-      <div class="record-title">Reviewer</div>
-      <div class="record-sub">ICML, COLM, ACL ARR, ICIP</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">2025</div>
-    <div class="record-main">
-      <div class="record-title">Reviewer</div>
-      <div class="record-sub">NeurIPS, ICLR, ICIP</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">2024</div>
-    <div class="record-main">
-      <div class="record-title">Reviewer</div>
-      <div class="record-sub">CIKM</div>
-    </div>
-  </li>
-</ul>
+    <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">2023–2027</div>
+        <div class="record-main">
+          <div class="record-title">Ph.D. in Computer Science</div>
+          <div class="record-sub">University of Kentucky</div>
+          <div class="record-desc">
+            Expected completion: May 2027. Focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.
+          </div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2018–2020</div>
+        <div class="record-main">
+          <div class="record-title">M.S. in Computer Science</div>
+          <div class="record-sub">Lahore University of Management Sciences (LUMS)</div>
+          <div class="record-desc">Thesis: Neural Network Compression. Advisor: Dr. Murtaza Taj.</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2013–2017</div>
+        <div class="record-main">
+          <div class="record-title">B.S. in Computer Science</div>
+          <div class="record-sub">University of Management and Technology (UMT), Pakistan</div>
+        </div>
+      </li>
+    </ul>
 
-<h2 id="background">Background</h2>
+    <h3>Research &amp; Industry</h3>
 
-<h3>Education</h3>
+    <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">Jan 2023–Present</div>
+        <div class="record-main">
+          <div class="record-title">Doctoral Researcher</div>
+          <div class="record-sub">University of Kentucky</div>
+          <div class="record-desc">
+            Proposed Multi-Granular Node Pruning across five component granularities with post hoc edge pruning, scaling causal circuit discovery to
+            8B-parameter LLMs on a single 40 GB GPU (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work
+            on automatic role-aware circuit discovery (<a href="https://arxiv.org/abs/2612.03340">arXiv:2612.03340</a>), sparse autoencoder
+            monosemanticity (EACL Findings 2026), dimension-level conditional activation steering via GAPS
+            (<a href="https://arxiv.org/abs/2609.01878">arXiv:2609.01878</a>), LLM lexicality effects
+            (<a href="https://arxiv.org/abs/2606.02750">arXiv:2606.02750</a>), and feed-forward semantics in code language models (ICSC 2026).
+          </div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">Jan 2020–Dec 2022</div>
+        <div class="record-main">
+          <div class="record-title">Research Associate</div>
+          <div class="record-sub">Computer Vision &amp; Graphics Lab, LUMS</div>
+          <div class="record-desc">
+            Led nine researchers on neural network compression, co-supervising two M.S. theses and seven undergraduate final-year projects. Developed
+            online network pruning (ICIP 2021), Teacher-Class Network distillation (BMVC 2021), constrained RL pruning (ICPR 2022), and Raspberry Pi
+            edge AI nodes for water quality monitoring.
+          </div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">Mar–Aug 2018</div>
+        <div class="record-main">
+          <div class="record-title">Full Stack Developer</div>
+          <div class="record-sub">Edraak Solutions, Lahore, Pakistan</div>
+          <div class="record-desc">
+            Designed and implemented a genetic algorithm for cloth roll cutting optimization, increasing material yield from 91% to 96%.
+          </div>
+        </div>
+      </li>
+    </ul>
 
-<ul class="record-list">
-  <li class="record-item">
-    <div class="record-date">2023–2027</div>
-    <div class="record-main">
-      <div class="record-title">Ph.D. in Computer Science</div>
-      <div class="record-sub">University of Kentucky</div>
-      <div class="record-desc">Expected completion: May 2027. Focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">2018–2020</div>
-    <div class="record-main">
-      <div class="record-title">M.S. in Computer Science</div>
-      <div class="record-sub">Lahore University of Management Sciences (LUMS)</div>
-      <div class="record-desc">Thesis: Neural Network Compression. Advisor: Dr. Murtaza Taj.</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">2013–2017</div>
-    <div class="record-main">
-      <div class="record-title">B.S. in Computer Science</div>
-      <div class="record-sub">University of Management and Technology (UMT), Pakistan</div>
-    </div>
-  </li>
-</ul>
+    <h3>Awards</h3>
 
-<h3>Research &amp; Industry</h3>
+    <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">2023</div>
+        <div class="record-main">
+          <div class="record-title">Graduate Fellowship</div>
+          <div class="record-sub">University of Kentucky</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2016</div>
+        <div class="record-main">
+          <div class="record-title">Dean's Merit Award</div>
+          <div class="record-sub">UMT</div>
+        </div>
+      </li>
+    </ul>
 
-<ul class="record-list">
-  <li class="record-item">
-    <div class="record-date">Jan 2023–Present</div>
-    <div class="record-main">
-      <div class="record-title">Doctoral Researcher</div>
-      <div class="record-sub">University of Kentucky</div>
-      <div class="record-desc">
-        Proposed Multi-Granular Node Pruning across five component granularities with post hoc edge pruning, scaling causal circuit discovery to 8B-parameter LLMs on a single 40 GB GPU (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work on automatic role-aware circuit discovery (<a href="https://arxiv.org/abs/2612.03340">arXiv:2612.03340</a>), sparse autoencoder monosemanticity (EACL Findings 2026), dimension-level conditional activation steering via GAPS (<a href="https://arxiv.org/abs/2609.01878">arXiv:2609.01878</a>), LLM lexicality effects (<a href="https://arxiv.org/abs/2606.02750">arXiv:2606.02750</a>), and feed-forward semantics in code language models (ICSC 2026).
-      </div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">Jan 2020–Dec 2022</div>
-    <div class="record-main">
-      <div class="record-title">Research Associate</div>
-      <div class="record-sub">Computer Vision &amp; Graphics Lab, LUMS</div>
-      <div class="record-desc">
-        Led nine researchers on neural network compression, co-supervising two M.S. theses and seven undergraduate final-year projects. Developed online network pruning (ICIP 2021), Teacher-Class Network distillation (BMVC 2021), constrained RL pruning (ICPR 2022), and Raspberry Pi edge AI nodes for water quality monitoring.
-      </div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">Mar–Aug 2018</div>
-    <div class="record-main">
-      <div class="record-title">Full Stack Developer</div>
-      <div class="record-sub">Edraak Solutions, Lahore, Pakistan</div>
-      <div class="record-desc">Designed and implemented a genetic algorithm for cloth roll cutting optimization, increasing material yield from 91% to 96%.</div>
-    </div>
-  </li>
-</ul>
-
-<h3>Awards</h3>
-
-<ul class="record-list">
-  <li class="record-item">
-    <div class="record-date">2023</div>
-    <div class="record-main">
-      <div class="record-title">Graduate Fellowship</div>
-      <div class="record-sub">University of Kentucky</div>
-    </div>
-  </li>
-  <li class="record-item">
-    <div class="record-date">2016</div>
-    <div class="record-main">
-      <div class="record-title">Dean's Merit Award</div>
-      <div class="record-sub">UMT</div>
-    </div>
-  </li>
-</ul>
-
-<p class="cv-callout">
-  For full academic history, mentorship details, technical skills, and references,
-  <a href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">download the complete CV (PDF)</a>.
-</p>
+    <p class="cv-callout">
+      For full academic history, mentorship details, technical skills, and references,
+      <a href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">download the complete CV (PDF)</a>.
+    </p>
+  </div>
+</section>

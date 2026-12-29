@@ -2,50 +2,6 @@
 layout: default
 ---
 
-<div class="post about-page">
-  <header class="hero-header">
-    <p class="hero-eyebrow">Ph.D. Candidate in Computer Science &middot; University of Kentucky &middot; Lexington, KY</p>
-    <h1 class="hero-title">{{ site.title }}</h1>
-    <nav class="profile-links" aria-label="Profile links">
-      <a class="profile-link-pill" href="mailto:{{ site.data.socials.email }}">
-        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
-        <span>Email</span>
-      </a>
-      <a
-        class="profile-link-pill"
-        href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}&amp;hl=en"
-        target="_blank"
-        rel="external nofollow noopener"
-      >
-        <i class="ai ai-google-scholar" aria-hidden="true"></i>
-        <span>Scholar</span>
-      </a>
-      <a
-        class="profile-link-pill"
-        href="https://github.com/{{ site.data.socials.github_username }}"
-        target="_blank"
-        rel="external nofollow noopener"
-      >
-        <i class="fa-brands fa-github" aria-hidden="true"></i>
-        <span>GitHub</span>
-      </a>
-      <a
-        class="profile-link-pill"
-        href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}"
-        target="_blank"
-        rel="external nofollow noopener"
-      >
-        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-        <span>LinkedIn</span>
-      </a>
-      <a class="profile-link-pill profile-link-cv" href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">
-        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
-        <span>CV (PDF)</span>
-      </a>
-    </nav>
-  </header>
-
-  <article class="about-article">
-    {{ content }}
-  </article>
+<div class="post editorial-page">
+  {{ content }}
 </div>
