@@ -1,0 +1,76 @@
+---
+---
+{% assign venue = entry.abbr %}
+{% assign badge_class = 'pub-badge' %}
+{% if entry.keywords contains 'preprint' %}
+  {% assign venue = venue | default: 'arXiv' %}
+  {% assign badge_class = 'pub-badge pub-badge-preprint' %}
+{% endif %}
+{% assign note = entry.note | strip %}
+{% assign show_bibtex = entry.bibtex_show | append: '' %}
+<div class="pub-entry">
+  <div class="pub-venue">
+    {%- if venue and venue != empty -%}
+      <span class="{{ badge_class }}">{{ venue }}</span>
+    {%- endif -%}
+  </div>
+  <div class="pub-body">
+    <div class="title">{{ entry.title }}</div>
+    <div class="author">
+      {%- for author in entry.author_array -%}
+        {%- assign author_is_self = false -%}
+        {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+        {%- assign author_last_html = author.last | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
+        {%- assign author_first_clean = author.first | strip -%}
+        {%- if site.scholar.last_name contains author_last_name -%}
+          {%- if site.scholar.first_name contains author_first_clean -%}
+            {%- assign author_is_self = true -%}
+          {%- endif -%}
+        {%- endif -%}
+        {%- unless forloop.first -%}
+          {%- if forloop.last and forloop.length == 2 -%}
+            {{- ' and ' -}}
+          {%- elsif forloop.last -%}
+            {{- ', and ' -}}
+          {%- else -%}
+            {{- ', ' -}}
+          {%- endif -%}
+        {%- endunless -%}
+        {%- if author_is_self -%}
+          <strong class="author-self">{{ author_first_clean }} {{ author_last_html }}</strong>
+        {%- else -%}
+          {{ author_first_clean }} {{ author_last_html }}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    <div class="periodical">
+      {%- if entry.type == 'article' -%}
+        <em>{{ entry.journal }}</em>
+      {%- elsif entry.type == 'inproceedings' or entry.type == 'incollection' -%}
+        <em>{{ entry.booktitle }}</em>
+      {%- else -%}
+        <em>{{ entry.type | default: 'arXiv preprint' }}</em>
+        {%- if entry.arxiv %}, arXiv:{{ entry.arxiv }}{% endif -%}
+      {%- endif -%}
+      {%- if entry.pages %}, pp. {{ entry.pages | replace: '--', '–' }}{% endif %}, {{ entry.year }}
+    </div>
+    {% if note.size > 0 %}
+      <div class="pub-note">{{ note }}</div>
+    {% endif %}
+    <div class="links">
+      {% if entry.arxiv %}
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0 pub-btn" role="button" target="_blank" rel="external nofollow noopener">
+          arXiv
+        </a>
+      {% endif %}
+      {% if show_bibtex == 'true' %}
+        <a class="bibtex btn btn-sm z-depth-0 pub-btn" role="button">Bib</a>
+      {% endif %}
+    </div>
+    {% if show_bibtex == 'true' %}
+      <div class="bibtex hidden">
+        {% highlight bibtex %}{{- entry.bibtex | hideCustomBibtex -}}{% endhighlight %}
+      </div>
+    {% endif %}
+  </div>
+</div>

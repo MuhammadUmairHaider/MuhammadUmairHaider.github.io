@@ -641,8 +641,6 @@ schedule:
     topic: Introduction
     description: Overview of course content and objectives
     materials:
-      - name: Slides
-        url: /assets/pdf/example_pdf.pdf
       - name: Reading
         url: https://example.com/reading
   - week: 2
@@ -837,8 +835,8 @@ In publications, the author entry for yourself is identified by string array `sc
 
 ```yaml
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Haider]
+  first_name: ["Muhammad Umair", "M. U.", "M.U."]
 ```
 
 If the entry matches one form of the last names and the first names, it will be underlined. Keep meta-information about your co-authors in [\_data/coauthors.yml](../_data/coauthors.yml) and Jekyll will insert links to their webpages automatically. The co-author data format is as follows, with the last names lower cased and without accents as the key:
@@ -892,7 +890,7 @@ In `v1.x`, bibliography buttons/layout runtime is gem-owned (`al_citations` + `a
 To add something to an entry's venue line — a badge such as "Oral" or "Spotlight", say — you don't need to copy the whole layout. Create `_includes/hook/bib.liquid` in your site instead. The layout includes it for every entry, if it exists, just after building the venue text, with `entry` in scope; append to `entrytype` and the result is what's displayed:
 
 ```liquid
-{%- if entry.key == 'einstein1905movement' -%}
+{%- if entry.key == 'your-citation-key' -%}
   {%- capture entrytype -%}{{ entrytype }} <span class="badge">Oral</span>{%- endcapture -%}
 {%- endif -%}
 ```
