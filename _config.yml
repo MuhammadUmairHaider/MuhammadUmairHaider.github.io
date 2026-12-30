@@ -66,8 +66,8 @@ bib_search: false
 
 max_width: 1040px
 
-serve_og_meta: false
-serve_schema_org: false
+serve_og_meta: true
+serve_schema_org: true
 og_image:
 
 analytics:
@@ -276,6 +276,7 @@ filtered_bibtex_keywords:
     additional_info,
     altmetric,
     annotation,
+    anthology,
     arxiv,
     award,
     award_name,
@@ -283,7 +284,6 @@ filtered_bibtex_keywords:
     blog,
     code,
     dimensions,
-    eprint,
     google_scholar_id,
     hal,
     html,

@@ -17,6 +17,7 @@ module.exports = {
     "pub-note",
     "pub-note-link",
     "pub-title-link",
+    "pub-honor",
     "pub-entry",
     "pub-body",
     "pub-btn",

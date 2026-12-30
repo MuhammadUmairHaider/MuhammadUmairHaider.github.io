@@ -87,7 +87,7 @@ social: false
 
     <ul class="record-list">
       <li class="record-item">
-        <div class="record-date">Spring 2025 &amp; Fall 2024</div>
+        <div class="record-date">Spring 2025; Fall 2024</div>
         <div class="record-main">
           <div class="record-title">CS101: Intro to Computer Science</div>
           <div class="record-sub">University of Kentucky</div>
@@ -159,9 +159,7 @@ social: false
         <div class="record-main">
           <div class="record-title">Ph.D. in Computer Science</div>
           <div class="record-sub">University of Kentucky</div>
-          <div class="record-desc">
-            Focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.
-          </div>
+          <div class="record-desc">Research focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.</div>
         </div>
       </li>
       <li class="record-item">
