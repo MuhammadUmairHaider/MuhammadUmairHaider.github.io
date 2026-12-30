@@ -75,10 +75,36 @@ social: false
 <section class="editorial-section" id="teaching" aria-labelledby="teaching-heading">
   <div class="section-rail">
     <span class="section-index">02</span>
-    <h2 id="teaching-heading">Teaching &amp; Service</h2>
-    <p class="section-count">5 Terms · 3 Service Years</p>
+    <h2 id="teaching-heading">Talks, Teaching &amp; Service</h2>
+    <p class="section-count">3 Talks · 5 Terms · 3 Service Years</p>
   </div>
   <div class="section-body">
+    <h3>Invited Talks</h3>
+
+    <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">2026</div>
+        <div class="record-main">
+          <div class="record-title">Beyond Discrete Neuronal Attribution: A Distributional Lens on Polysemanticity in LLMs</div>
+          <div class="record-sub">Australasian Language Technology Association</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2025</div>
+        <div class="record-main">
+          <div class="record-title">Exploration of Neuronal Activations</div>
+          <div class="record-sub">Computer Science Department, University of Kentucky</div>
+        </div>
+      </li>
+      <li class="record-item">
+        <div class="record-date">2022</div>
+        <div class="record-main">
+          <div class="record-title">Neural Network Compression</div>
+          <div class="record-sub">Computer Vision for Digital Forestry, National Agriculture Robotics Workshop – LUMS</div>
+        </div>
+      </li>
+    </ul>
+
     <h3>Teaching</h3>
 
     <p class="teaching-note">All appointments below were Teaching Assistant roles.</p>
