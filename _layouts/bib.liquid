@@ -8,6 +8,12 @@
 {% endif %}
 {% assign note = entry.note | strip %}
 {% assign show_bibtex = entry.bibtex_show | append: '' %}
+{% assign primary_url = '' %}
+{% if entry.openreview %}
+  {% assign primary_url = entry.openreview %}
+{% elsif entry.arxiv %}
+  {% assign primary_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
+{% endif %}
 <div class="pub-entry">
   <div class="pub-venue">
     {%- if venue and venue != empty -%}
@@ -15,7 +21,13 @@
     {%- endif -%}
   </div>
   <div class="pub-body">
-    <div class="title">{{ entry.title }}</div>
+    <div class="title">
+      {%- if primary_url != '' -%}
+        <a class="pub-title-link" href="{{ primary_url }}" target="_blank" rel="external nofollow noopener">{{ entry.title }}</a>
+      {%- else -%}
+        {{ entry.title }}
+      {%- endif -%}
+    </div>
     <div class="author">
       {%- for author in entry.author_array -%}
         {%- assign author_is_self = false -%}
@@ -56,12 +68,21 @@
     {% if note.size > 0 %}
       <div class="pub-note">
         <span class="pub-note-mark" aria-hidden="true">◇</span>
-        {{ note }}
+        {%- if entry.workshop_url -%}
+          <a class="pub-note-link" href="{{ entry.workshop_url }}" target="_blank" rel="external nofollow noopener">{{ note }} ↗</a>
+        {%- else -%}
+          {{ note }}
+        {%- endif -%}
       </div>
     {% endif %}
     <div class="links">
-      {% if entry.keywords contains 'preprint' and entry.arxiv %}
+      {% if entry.openreview %}
+        <a class="pub-btn" href="{{ entry.openreview }}" target="_blank" rel="external nofollow noopener">OpenReview ↗</a>
+      {% elsif entry.arxiv %}
         <a class="pub-btn" href="https://arxiv.org/abs/{{ entry.arxiv }}" target="_blank" rel="external nofollow noopener">arXiv ↗</a>
+      {% endif %}
+      {% if entry.code %}
+        <a class="pub-btn" href="{{ entry.code }}" target="_blank" rel="external nofollow noopener">Code ↗</a>
       {% endif %}
       {% if show_bibtex == 'true' %}
         <a class="bibtex pub-btn" role="button" href="#bibtex-{{ entry.key }}" aria-controls="bibtex-{{ entry.key }}">BibTeX</a>

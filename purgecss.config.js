@@ -15,6 +15,8 @@ module.exports = {
     "venue-tag",
     "venue-tag-preprint",
     "pub-note",
+    "pub-note-link",
+    "pub-title-link",
     "pub-entry",
     "pub-body",
     "pub-btn",

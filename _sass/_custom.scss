@@ -453,6 +453,19 @@ button:focus-visible {
     text-wrap: pretty;
   }
 
+  .pub-title-link {
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+    }
+  }
+
   .author,
   .periodical {
     margin-top: 0.3rem;
@@ -484,6 +497,19 @@ button:focus-visible {
 
   .pub-note-mark {
     color: var(--global-theme-color);
+  }
+
+  .pub-note-link {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+    }
   }
 
   .links {
