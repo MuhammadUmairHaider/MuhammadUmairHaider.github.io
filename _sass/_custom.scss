@@ -324,7 +324,7 @@ button:focus-visible {
 }
 
 .dossier-interests {
-  margin-top: 1.65rem;
+  margin-top: 0;
 
   ol {
     display: grid;
@@ -344,6 +344,10 @@ button:focus-visible {
     font: 400 0.75rem/1 var(--font-mono);
     color: var(--global-theme-color);
   }
+}
+
+.dossier-contact {
+  margin-top: 1.55rem;
 }
 
 .editorial-section {
