@@ -190,8 +190,8 @@ social: false
           <div class="record-title">Doctoral Researcher</div>
           <div class="record-sub">University of Kentucky</div>
           <div class="record-desc">
-            Proposed Multi-Granular Node Pruning across five component granularities with post hoc edge pruning, scaling causal circuit discovery to
-            8B-parameter LLMs on a single 40 GB GPU (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work
+            Proposed Multi-Granular Node Pruning for causal circuit discovery, with post hoc edge pruning, extracting compact, interpretable causal
+            circuits from LLMs (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work
             on automatic role-aware circuit discovery (<a href="https://arxiv.org/abs/2612.03340">arXiv:2612.03340</a>), sparse autoencoder
             monosemanticity (EACL Findings 2026), dimension-level conditional activation steering via GAPS
             (<a href="https://arxiv.org/abs/2609.01878">arXiv:2609.01878</a>), LLM lexicality effects
