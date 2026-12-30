@@ -19,8 +19,7 @@ social: false
       </p>
       <p>
         Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, where I worked on neural network compression,
-        pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS and my B.S. in Computer Science from the University of
-        Management and Technology, Pakistan.
+        pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS.
       </p>
     </div>
   </div>
@@ -167,13 +166,6 @@ social: false
           <div class="record-title">M.S. in Computer Science</div>
           <div class="record-sub">Lahore University of Management Sciences (LUMS)</div>
           <div class="record-desc">Thesis: Neural Network Compression. Advisor: Dr. Murtaza Taj.</div>
-        </div>
-      </li>
-      <li class="record-item">
-        <div class="record-date">2013–2017</div>
-        <div class="record-main">
-          <div class="record-title">B.S. in Computer Science</div>
-          <div class="record-sub">University of Management and Technology (UMT), Pakistan</div>
         </div>
       </li>
     </ul>
