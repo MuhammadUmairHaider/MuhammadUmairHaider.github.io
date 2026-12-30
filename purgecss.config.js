@@ -25,7 +25,6 @@ module.exports = {
     "editorial-section",
     "section-rail",
     "section-body",
-    "dossier-contact",
     "dossier-cv-btn",
     "dropdown-menu",
     "dropdown-item",

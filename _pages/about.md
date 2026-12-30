@@ -18,43 +18,40 @@ social: false
         geometry.
       </p>
       <p>
-        Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, Pakistan, where I worked on neural network compression,
+        Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, where I worked on neural network compression,
         pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS and my B.S. in Computer Science from the University of
         Management and Technology, Pakistan.
       </p>
     </div>
   </div>
 
-  <aside class="masthead-dossier" aria-labelledby="research-interests">
+  <aside class="masthead-dossier" aria-label="Profile overview">
+    <dl class="dossier-meta">
+      <dt>Location</dt>
+      <dd>Lexington, KY, USA</dd>
+      <dt>Ph.D. Program</dt>
+      <dd>2023–Present</dd>
+      <dt>Advisor</dt>
+      <dd>Dr. Muhammad AbuBakr Siddique</dd>
+    </dl>
+    <nav class="dossier-links" aria-label="Profile links">
+      <a href="mailto:{{ site.data.socials.email }}">Email</a>
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}&amp;hl=en" target="_blank" rel="noopener">
+        Google Scholar
+      </a>
+      <a href="https://github.com/{{ site.data.socials.github_username }}" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+    <a class="dossier-cv-btn" href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a>
+
     <div class="dossier-interests">
-      <h2 class="dossier-label" id="research-interests">Research Interests</h2>
+      <h3 class="dossier-label" id="research-interests">Research Interests</h3>
       <ol aria-labelledby="research-interests">
         <li><span>01</span> Mechanistic interpretability</li>
         <li><span>02</span> Causal circuit discovery</li>
         <li><span>03</span> Representation geometry</li>
         <li><span>04</span> Model compression</li>
       </ol>
-    </div>
-
-    <div class="dossier-contact">
-      <h2 class="dossier-label" id="contact-heading">Profile &amp; Links</h2>
-      <dl class="dossier-meta">
-        <dt>Location</dt>
-        <dd>Lexington, KY, USA</dd>
-        <dt>Ph.D. Program</dt>
-        <dd>2023–Present</dd>
-        <dt>Advisor</dt>
-        <dd>Dr. Muhammad AbuBakr Siddique</dd>
-      </dl>
-      <nav class="dossier-links" aria-label="Profile links">
-        <a href="mailto:{{ site.data.socials.email }}">Email</a>
-        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}&amp;hl=en" target="_blank" rel="noopener">
-          Google Scholar
-        </a>
-        <a href="https://github.com/{{ site.data.socials.github_username }}" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
-      </nav>
-      <a class="dossier-cv-btn" href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a>
     </div>
   </aside>
 </div>
@@ -92,28 +89,28 @@ social: false
         <div class="record-date">Spring 2025; Fall 2024</div>
         <div class="record-main">
           <div class="record-title">CS101: Intro to Computer Science</div>
-          <div class="record-sub">University of Kentucky, USA</div>
+          <div class="record-sub">University of Kentucky</div>
         </div>
       </li>
       <li class="record-item">
         <div class="record-date">Spring 2024</div>
         <div class="record-main">
           <div class="record-title">CS215: Design &amp; Analysis of Algorithms</div>
-          <div class="record-sub">University of Kentucky, USA</div>
+          <div class="record-sub">University of Kentucky</div>
         </div>
       </li>
       <li class="record-item">
         <div class="record-date">Spring 2020</div>
         <div class="record-main">
           <div class="record-title">CS437/5317: Deep Learning</div>
-          <div class="record-sub">LUMS, Pakistan</div>
+          <div class="record-sub">LUMS</div>
         </div>
       </li>
       <li class="record-item">
         <div class="record-date">Fall 2015</div>
         <div class="record-main">
           <div class="record-title">MA210: Linear Algebra</div>
-          <div class="record-sub">UMT, Pakistan</div>
+          <div class="record-sub">UMT</div>
         </div>
       </li>
     </ul>
@@ -160,7 +157,7 @@ social: false
         <div class="record-date">2023–Present</div>
         <div class="record-main">
           <div class="record-title">Ph.D. in Computer Science</div>
-          <div class="record-sub">University of Kentucky, USA</div>
+          <div class="record-sub">University of Kentucky</div>
           <div class="record-desc">Research focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.</div>
         </div>
       </li>
@@ -168,7 +165,7 @@ social: false
         <div class="record-date">2018–2020</div>
         <div class="record-main">
           <div class="record-title">M.S. in Computer Science</div>
-          <div class="record-sub">Lahore University of Management Sciences (LUMS), Pakistan</div>
+          <div class="record-sub">Lahore University of Management Sciences (LUMS)</div>
           <div class="record-desc">Thesis: Neural Network Compression. Advisor: Dr. Murtaza Taj.</div>
         </div>
       </li>
@@ -188,7 +185,7 @@ social: false
         <div class="record-date">Jan 2023–Present</div>
         <div class="record-main">
           <div class="record-title">Doctoral Researcher</div>
-          <div class="record-sub">University of Kentucky, USA</div>
+          <div class="record-sub">University of Kentucky</div>
           <div class="record-desc">
             Proposed Multi-Granular Node Pruning for causal circuit discovery, with post hoc edge pruning, extracting compact, interpretable causal
             circuits from LLMs (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work
@@ -203,7 +200,7 @@ social: false
         <div class="record-date">Jan 2020–Dec 2022</div>
         <div class="record-main">
           <div class="record-title">Research Associate</div>
-          <div class="record-sub">Computer Vision &amp; Graphics Lab, LUMS, Pakistan</div>
+          <div class="record-sub">Computer Vision &amp; Graphics Lab, LUMS</div>
           <div class="record-desc">
             Led nine researchers on neural network compression, co-supervising two M.S. theses and seven undergraduate final-year projects. Developed
             online network pruning (ICIP 2021), Teacher-Class Network distillation (BMVC 2021), constrained RL pruning (ICPR 2022), and Raspberry Pi
@@ -230,14 +227,14 @@ social: false
         <div class="record-date">2023</div>
         <div class="record-main">
           <div class="record-title">Graduate Fellowship</div>
-          <div class="record-sub">University of Kentucky, USA</div>
+          <div class="record-sub">University of Kentucky</div>
         </div>
       </li>
       <li class="record-item">
         <div class="record-date">2016</div>
         <div class="record-main">
           <div class="record-title">Dean's Merit Award</div>
-          <div class="record-sub">UMT, Pakistan</div>
+          <div class="record-sub">UMT</div>
         </div>
       </li>
     </ul>
