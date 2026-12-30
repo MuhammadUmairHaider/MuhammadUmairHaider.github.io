@@ -15,7 +15,7 @@ social: false
       <p>
         I am a Ph.D. candidate in Computer Science at the University of Kentucky, advised by Dr. Muhammad AbuBakr Siddique. My research focuses on
         mechanistic interpretability of large language models, particularly causal circuit discovery, neuronal attribution, and representation
-        geometry. I expect to complete my Ph.D. in May 2027.
+        geometry.
       </p>
       <p>
         Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, where I worked on neural network compression,
@@ -30,8 +30,8 @@ social: false
     <dl class="dossier-meta">
       <dt>Location</dt>
       <dd>Lexington, KY, USA</dd>
-      <dt>Expected Ph.D.</dt>
-      <dd>May 2027</dd>
+      <dt>Ph.D. Program</dt>
+      <dd>2023–Present</dd>
       <dt>Advisor</dt>
       <dd>Dr. Muhammad AbuBakr Siddique</dd>
     </dl>
@@ -155,12 +155,12 @@ social: false
 
     <ul class="record-list">
       <li class="record-item">
-        <div class="record-date">2023–2027</div>
+        <div class="record-date">2023–Present</div>
         <div class="record-main">
           <div class="record-title">Ph.D. in Computer Science</div>
           <div class="record-sub">University of Kentucky</div>
           <div class="record-desc">
-            Expected completion: May 2027. Focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.
+            Focus: Mechanistic Interpretability of LLMs. Advisor: Dr. Muhammad AbuBakr Siddique.
           </div>
         </div>
       </li>
