@@ -70,15 +70,13 @@ social: false
   </div>
 </section>
 
-<section class="editorial-section" id="teaching" aria-labelledby="teaching-heading">
+<section class="editorial-section" id="talks" aria-labelledby="talks-heading">
   <div class="section-rail">
     <span class="section-index">02</span>
-    <h2 id="teaching-heading">Talks, Teaching &amp; Service</h2>
-    <p class="section-count">3 Talks · 6 Terms · 3 Service Years</p>
+    <h2 id="talks-heading">Invited Talks</h2>
+    <p class="section-count">3 Invited Talks</p>
   </div>
   <div class="section-body">
-    <h3>Invited Talks</h3>
-
     <ul class="record-list">
       <li class="record-item">
         <div class="record-date">2026</div>
@@ -102,7 +100,16 @@ social: false
         </div>
       </li>
     </ul>
+  </div>
+</section>
 
+<section class="editorial-section" id="teaching" aria-labelledby="teaching-heading">
+  <div class="section-rail">
+    <span class="section-index">03</span>
+    <h2 id="teaching-heading">Teaching &amp; Service</h2>
+    <p class="section-count">6 Terms · 3 Service Years</p>
+  </div>
+  <div class="section-body">
     <h3>Teaching</h3>
 
     <p class="teaching-note">All appointments below were Teaching Assistant roles.</p>
@@ -175,7 +182,7 @@ social: false
 
 <section class="editorial-section" id="background" aria-labelledby="background-heading">
   <div class="section-rail">
-    <span class="section-index">03</span>
+    <span class="section-index">04</span>
     <h2 id="background-heading">Background</h2>
     <p class="section-count">Education · Experience</p>
   </div>

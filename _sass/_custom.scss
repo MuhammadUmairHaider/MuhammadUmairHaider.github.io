@@ -693,7 +693,7 @@ footer.sticky-bottom {
 @media (576px <= width < 860px) {
   #navbar {
     .navbar-menu-list {
-      gap: clamp(0.6rem, 5vw - 1.2rem, 1.4rem);
+      gap: clamp(0.45rem, 3.2vw - 0.7rem, 1.2rem);
     }
 
     .site-brand {
@@ -701,7 +701,7 @@ footer.sticky-bottom {
     }
 
     .nav-link {
-      font-size: clamp(0.75rem, 2vw, 0.875rem);
+      font-size: clamp(0.72rem, 1.85vw, 0.85rem);
     }
 
     .nav-index {
