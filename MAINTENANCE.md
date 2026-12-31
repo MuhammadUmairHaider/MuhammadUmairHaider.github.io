@@ -1,14 +1,17 @@
 # Maintaining Muhammad Umair Haider’s website
 
-## Single-Source Workflow (Recommended)
+## Single-source workflow
 
-Edit `../profile.md` (outside this repository) and run `../sync` from the parent folder (`/Users/muhammadumairhaider/Work/Personal Website/`):
+Edit `../profile.yaml` in the parent workspace. Keep publications and preprints in display order. The sync script derives venue abbreviations, section counts and CV numbering from the profile.
 
-- `../sync` — validates `profile.md`, regenerates `_pages/about.md`, `_bibliography/papers.bib`, `_data/socials.yml`, `_data/venues.yml`, `../cv/cv.typ`, compiles `../cv/Muhammad_Umair_Haider_CV.pdf`, and copies it to `assets/pdf/Muhammad_Umair_Haider_CV.pdf`.
-- `../sync --check` — validates and reports drift without writing any files.
-- `../sync --push "Commit message"` — runs a full sync, commits the 5 generated files, and pushes to `origin main`.
+Run these commands from the website repository root with [uv](https://docs.astral.sh/uv/) installed.
 
-CV-only fields (`phone`, `Technical Skills`, `Mentorship`, and `References`) are never written to the website HTML.
+- `../sync` validates the profile, regenerates `_pages/about.md`, `_bibliography/papers.bib`, `_data/socials.yml`, `_data/venues.yml` and `../cv/cv.typ`, then compiles the CV in `../cv/` and copies it to `assets/pdf/`.
+- `../sync --check` compares the five generated text files with the profile without writing files. It exits with status 1 if any have drifted.
+- `../sync --no-pdf` updates only the text files.
+- `../sync --push "Commit message"` runs a full sync, commits changes to the four generated website text files and the CV PDF if needed, then pushes `main` to `origin`.
+
+The phone number, technical skills, mentorship and references stay out of the website HTML. They appear in the publicly downloadable CV when supplied.
 
 ## Design and navigation
 

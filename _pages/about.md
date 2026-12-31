@@ -1,4 +1,5 @@
 ---
+# GENERATED from ../profile.yaml via ../sync — edit profile.yaml instead of this file.
 layout: about
 title: About
 permalink: /
