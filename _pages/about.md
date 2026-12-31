@@ -76,7 +76,7 @@ social: false
   <div class="section-rail">
     <span class="section-index">02</span>
     <h2 id="teaching-heading">Talks, Teaching &amp; Service</h2>
-    <p class="section-count">3 Talks · 5 Terms · 3 Service Years</p>
+    <p class="section-count">3 Talks · 6 Terms · 3 Service Years</p>
   </div>
   <div class="section-body">
     <h3>Invited Talks</h3>
@@ -110,6 +110,13 @@ social: false
     <p class="teaching-note">All appointments below were Teaching Assistant roles.</p>
 
     <ul class="record-list">
+      <li class="record-item">
+        <div class="record-date">Fall 2026</div>
+        <div class="record-main">
+          <div class="record-title">CS301: Practical Programming for Artificial Intelligence</div>
+          <div class="record-sub">University of Kentucky</div>
+        </div>
+      </li>
       <li class="record-item">
         <div class="record-date">Spring 2025; Fall 2024</div>
         <div class="record-main">
