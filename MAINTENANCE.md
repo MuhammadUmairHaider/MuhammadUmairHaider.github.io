@@ -1,11 +1,14 @@
 # Maintaining Muhammad Umair Haider’s website
 
-## Content
+## Single-Source Workflow (Recommended)
 
-- Edit the biography, research interests, teaching, service, education, experience, and awards in `_pages/about.md`.
-- Add publications to `_bibliography/papers.bib` in display order. Use `keywords = {reviewed}` or `keywords = {preprint}` and set `abbr = {...}` to the venue abbreviation. Register new abbreviations in `_data/venues.yml`. Set `bibtex_show = {true}` for a BibTeX button and use `arxiv` for the preprint ID. The two lists update automatically.
-- Update contact details and profile IDs in `_data/socials.yml`. Edit the affiliation, dossier, and section counts in `_pages/about.md`.
-- Replace the three-page CV at `assets/pdf/Muhammad_Umair_Haider_CV.pdf`. Keep the filename so all three CV links continue to work.
+Edit `../profile.md` (outside this repository) and run `../sync` from the parent folder (`/Users/muhammadumairhaider/Work/Personal Website/`):
+
+- `../sync` — validates `profile.md`, regenerates `_pages/about.md`, `_bibliography/papers.bib`, `_data/socials.yml`, `_data/venues.yml`, `../cv/cv.typ`, compiles `../cv/Muhammad_Umair_Haider_CV.pdf`, and copies it to `assets/pdf/Muhammad_Umair_Haider_CV.pdf`.
+- `../sync --check` — validates and reports drift without writing any files.
+- `../sync --push "Commit message"` — runs a full sync, commits the 5 generated files, and pushes to `origin main`.
+
+CV-only fields (`phone`, `Technical Skills`, `Mentorship`, and `References`) are never written to the website HTML.
 
 ## Design and navigation
 

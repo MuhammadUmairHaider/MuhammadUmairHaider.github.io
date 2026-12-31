@@ -13,13 +13,10 @@ social: false
     <p class="masthead-subtitle">Ph.D. Candidate in Computer Science · University of Kentucky</p>
     <div class="masthead-bio">
       <p>
-        I am a Ph.D. candidate in Computer Science at the University of Kentucky, advised by Dr. Muhammad AbuBakr Siddique. My research focuses on
-        mechanistic interpretability of large language models, particularly causal circuit discovery, neuronal attribution, and representation
-        geometry.
+        I am a Ph.D. candidate in Computer Science at the University of Kentucky, advised by Dr. Muhammad AbuBakr Siddique. My research focuses on mechanistic interpretability of large language models, particularly causal circuit discovery, neuronal attribution, and representation geometry.
       </p>
       <p>
-        Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, where I worked on neural network compression,
-        pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS.
+        Previously, I was a Research Associate in the Computer Vision &amp; Graphics Lab at LUMS, where I worked on neural network compression, pruning, and knowledge distillation. I received my M.S. in Computer Science from LUMS.
       </p>
     </div>
   </div>
@@ -212,12 +209,7 @@ social: false
           <div class="record-title">Doctoral Researcher</div>
           <div class="record-sub">University of Kentucky</div>
           <div class="record-desc">
-            Proposed Multi-Granular Node Pruning for causal circuit discovery, with post hoc edge pruning, extracting compact, interpretable causal
-            circuits from LLMs (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work
-            on automatic role-aware circuit discovery (<a href="https://arxiv.org/abs/2612.03340">arXiv:2612.03340</a>), sparse autoencoder
-            monosemanticity (EACL Findings 2026), dimension-level conditional activation steering via GAPS
-            (<a href="https://arxiv.org/abs/2609.01878">arXiv:2609.01878</a>), LLM lexicality effects
-            (<a href="https://arxiv.org/abs/2606.02750">arXiv:2606.02750</a>), and feed-forward semantics in code language models (ICSC 2026).
+            Proposed Multi-Granular Node Pruning for causal circuit discovery, with post hoc edge pruning, extracting compact, interpretable causal circuits from LLMs (COLM 2026). Created NeuronLens for range-based neuronal attribution (TMLR 2026). Co-authored work on automatic role-aware circuit discovery (<a href="https://arxiv.org/abs/2612.03340">arXiv:2612.03340</a>), sparse autoencoder monosemanticity (EACL Findings 2026), dimension-level conditional activation steering via GAPS (<a href="https://arxiv.org/abs/2609.01878">arXiv:2609.01878</a>), LLM lexicality effects (<a href="https://arxiv.org/abs/2606.02750">arXiv:2606.02750</a>), and feed-forward semantics in code language models (ICSC 2026).
           </div>
         </div>
       </li>
@@ -227,9 +219,7 @@ social: false
           <div class="record-title">Research Associate</div>
           <div class="record-sub">Computer Vision &amp; Graphics Lab, LUMS</div>
           <div class="record-desc">
-            Led nine researchers on neural network compression, co-supervising two M.S. theses and seven undergraduate final-year projects. Developed
-            online network pruning (ICIP 2021), Teacher-Class Network distillation (BMVC 2021), constrained RL pruning (ICPR 2022), and Raspberry Pi
-            edge AI nodes for water quality monitoring.
+            Led nine researchers on neural network compression, co-supervising two M.S. theses and seven undergraduate final-year projects. Developed online network pruning (ICIP 2021), Teacher-Class Network distillation (BMVC 2021), constrained RL pruning (ICPR 2022), and Raspberry Pi edge AI nodes for water quality monitoring.
           </div>
         </div>
       </li>
